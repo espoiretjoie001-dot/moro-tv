@@ -1,0 +1,114 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>القنوات المغربية 🇲🇦 | Moro TV</title><style>
+<link rel="icon" type="image/png" href="icon.png">
+*{box-sizing:border-box}body{margin:0;color:#fff;font-family:system-ui,Tahoma;background:radial-gradient(600px 300px at 85% 0,#14532d88,transparent),radial-gradient(600px 300px at 5% 0,#7f1d1d66,transparent),#05070d;min-height:100vh}
+header{position:sticky;top:0;z-index:9;background:#05070dcc;backdrop-filter:blur(15px);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18}
+.brand{display:flex;gap:10px;align-items:center}
+.flag{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#c1272d,#8f1d22);display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #c1272d55}
+.brand b{font-size:21px}.brand small{display:block;color:#94a3b8;font-size:10px;margin-top:2px}
+.live{color:#6ee7b7;border:1px solid #34d39955;background:#34d39914;padding:8px 12px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap}
+main{max-width:1100px;margin:auto;padding:14px 12px 20px}
+h2{margin:2px 2px 11px;font-size:17px}
+.rail{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.ch{flex:0 0 86px;border:1px solid #ffffff1c;background:linear-gradient(160deg,#ffffff14,#ffffff05);color:#fff;border-radius:20px;padding:12px 5px 10px;cursor:pointer}
+.ch.active{border-color:#facc15;background:#facc1522;box-shadow:0 10px 26px #0007}
+.logo{width:60px;height:60px;margin:auto;background:#fff;border-radius:18px;display:grid;place-items:center;overflow:hidden;color:#111;font-weight:950;font-size:22px}
+.logo img{width:100%;height:100%;object-fit:contain;padding:0;transform:scale(3.2)}
+.logo2m{width:100%;height:100%;background:linear-gradient(145deg,#00b35c,#006b35);color:#fff;display:grid;place-items:center;font-size:26px;direction:ltr;line-height:1}
+.logo2m small{font-size:8px;display:block;text-align:center;letter-spacing:2px}
+.medi{font-size:15px;direction:ltr}.medi em{font-style:normal;color:#dc2626;font-size:24px}
+.medi small{display:block;font-size:8px;text-align:center}
+.ch b{display:block;margin-top:9px;font-size:12px;white-space:nowrap}
+.tag{display:inline-block;margin-top:5px;color:#a7f3d0;background:#22c55e22;padding:3px 8px;border-radius:99px;font-size:9px}
+.player{background:#ffffff10;border:1px solid #ffffff22;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px #0009;margin-top:4px}
+.head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
+.now{display:flex;gap:11px;align-items:center}.mini{width:44px;height:44px;background:#fff;border-radius:14px;display:grid;place-items:center;overflow:hidden;color:#111;font-weight:950}
+.mini img{width:100%;height:100%;object-fit:contain;padding:0;transform:scale(3.2)}
+.now small{display:block;color:#94a3b8;font-size:11px}
+.head button{width:42px;height:42px;border-radius:14px;border:1px solid #ffffff22;background:#ffffff10;color:#fff;font-size:18px}
+.screen{aspect-ratio:16/9;background:#000;position:relative}
+.screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.welcome{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#94a3b8}
+.welcome .play{width:66px;height:66px;margin:0 auto 10px;border-radius:20px;background:linear-gradient(145deg,#ffe9a8,#c9932b);color:#111;display:grid;place-items:center;font-size:26px}
+.foot{display:flex;justify-content:space-between;padding:10px 14px;font-size:11px;color:#94a3b8}
+#status{color:#6ee7b7;font-weight:800}
+.ads{margin-top:16px;min-height:110px;border:2px dashed #ffffff2a;border-radius:20px;background:#ffffff06;display:grid;place-items:center;text-align:center;color:#64748b;padding:18px}
+.ads b{font-size:15px;color:#94a3b8;letter-spacing:2px}
+.ads small{display:block;margin-top:5px;font-size:11px}
+.player.full{position:fixed;inset:0;z-index:99;border-radius:0;display:flex;flex-direction:column}
+.player.full .screen{flex:1;aspect-ratio:auto}
+@media(max-width:600px){.screen{aspect-ratio:16/10}.brand b{font-size:19px}}
+</style></head><body>
+<header>
+<div class="brand"><div class="flag"><img src="icon.png" style="width:100%;height:100%;object-fit:cover;border-radius:14px"></div>
+<div><b>القنوات المغربية</b><small>Moro TV • بث مباشر</small></div></>
+<div class="live">● مباشر</div></header>
+<main>
+<h2>📺 اختر قناة</h2>
+<div class="rail" id="rail"></div>
+<section class="player" id="player">
+<div class="head"><div class="now"><div class="mini" id="mini">TV</div>
+<div><b id="current">اختر قناة من الأعلى</b><small id="sub2">القنوات المغربية 🇲🇦</small></div></div>
+<div><button id="reload">↻</button> <button id="fs">⛶</button></div></div>
+<div class="screen" id="screen"><div class="welcome"><div><div class="play">▶</div><b>القنوات المغربية 🇲🇦</b><br><small>اختر قناة من الأعلى</small></div></div></div>
+<div class="foot"><span id="status">● جاهز</span><span>LIVE TV 🇲🇦</span></div></section>
+<div class="ads" id="ads"><div><b>ADS</b><small>مساحة إعلانية</small></div></div>
+</main>
+<script>
+const S="https://snrtlive.ma/sites/default/files/styles/large/public/2023-04/";
+const C=[
+["الأولى",S+"alaoula_1_1.png?itok=w_xClxp7","https://snrt.player.easybroadcast.io/events/73_aloula_w1dqfwm","وطنية"],
+["2M Monde","2M",["https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8","https://stream-lb.livemediama.com/2m/hls/master.m3u8"],"عامة","hls"],
+["الرياضية",S+"arryadia_0_1.png?itok=awK6Mor-","https://snrt.player.easybroadcast.io/events/73_arryadia_k2tgcj0","رياضة"],
+["الثقافية",S+"Taqafya_0_1.png?itok=0zr8oI2z","https://snrt.player.easybroadcast.io/events/73_arrabia_hthcj4p","ثقافة"],
+["المغربية",S+"Almaghribiya_0_1.png?itok=9MEMN8eV","https://snrt.player.easybroadcast.io/events/73_almaghribia_83tz85q","وطنية"],
+["السادسة","6","https://snrt.player.easybroadcast.io/events/73_assadissa_7b7u5n1","دينية"],
+["تمازيغت",S+"Tamazight_0_1.png?itok=ugcd0Ew-","https://snrt.player.easybroadcast.io/events/73_tamazight_tccybxt","أمازيغية"],
+["العيون",S+"Laayoune_0_1.png?itok=osDcjWjv","https://snrt.player.easybroadcast.io/events/73_laayoune_pgagr52","جهوية"],
+["ميدي 1 عربي","M1|عربي","https://medi1tv.player.easybroadcast.io/events/83_medi1tv-arabic_g90v4ec","أخبار"],
+["ميدي 1 مغرب","M1|مغرب","https://medi1tv.player.easybroadcast.io/events/83_medi1tv-maghreb_jnbspmg","أخبار"]];
+let active=null,hls=null;const $=i=>document.getElementById(i);
+function logo(c){
+ if(c[1]==="2M")return '<span class="logo2m"><span>2M<small>MONDE</small></span></span>';
+ if(c[1].startsWith("M1|"))return '<span class="medi">MEDI<em>1</em><small>'+c[1].split("|")[1]+'</small></span>';
+ if(c[1].startsWith("http"))return '<img src="'+c[1]+'" onerror="this.outerHTML=\''+c[0][0]+'\'">';
+ return c[1];
+}
+function draw(){$("rail").innerHTML="";C.forEach((c,i)=>{
+ let b=document.createElement("button");
+ b.className="ch"+(active===i?" active":"");
+ b.innerHTML='<span class="logo">'+logo(c)+'</span><b>'+c[0]+'</b><span class="tag">● '+c[3]+'</span>';
+ b.onclick=()=>play(i);$("rail").appendChild(b);});}
+function loadHls(cb){if(window.Hls)return cb();
+ let s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/hls.js@1";
+ s.onload=cb;document.head.appendChild(s);}
+function playHls(u,n){n=n||0;
+ if(n>=u.length){$("status").textContent="● 2M محبوسة";return}
+ $("status").textContent="● جارٍ التحميل";
+ if(hls){hls.destroy();hls=null}
+ $("screen").innerHTML="";
+ let v=document.createElement("video");
+ v.controls=v.autoplay=v.playsInline=true;$("screen").appendChild(v);
+ v.onplaying=()=>$("status").textContent="● خدامة";
+ if(v.canPlayType("application/vnd.apple.mpegurl")){v.src=u[n];v.onerror=()=>playHls(u,n+1)}
+ else loadHls(()=>{hls=new Hls({startLevel:0,capLevelToPlayerSize:true,maxBufferLength:30});
+  hls.loadSource(u[n]);hls.attachMedia(v);
+  hls.on(Hls.Events.MANIFEST_PARSED,()=>{hls.currentLevel=0;v.play().catch(()=>{v.muted=true;v.play()})});
+  hls.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)playHls(u,n+1)});});}
+function play(i){active=i;let c=C[i];
+ $("current").textContent=c[0];$("sub2").textContent=c[3]+" • بث مباشر 🇲🇦";
+ $("mini").innerHTML=logo(c);draw();
+ if(c[4]==="hls")return playHls(c[2],0);
+ if(hls){hls.destroy();hls=null}
+ $("status").textContent="● جارٍ التحميل";$("screen").innerHTML="";
+ let f=document.createElement("iframe");f.src=c[2];
+ f.allow="autoplay; fullscreen; picture-in-picture; encrypted-media";
+ f.setAttribute("allowfullscreen","");
+ f.onload=()=>$("status").textContent="● المشغل جاهز";
+ $("screen").appendChild(f);}
+$("reload").onclick=()=>active!==null&&play(active);
+$("fs").onclick=()=>$("player").classList.toggle("full");
+draw();
+</script></body></html>
