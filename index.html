@@ -1,11 +1,14 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>القنوات المغربية 🇲🇦 | Moro TV</title><style>
+<title>القنوات المغربية 🇲🇦 | Moro TV</title>
 <link rel="icon" type="image/png" href="icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c1272d">
+<style>
 *{box-sizing:border-box}body{margin:0;color:#fff;font-family:system-ui,Tahoma;background:radial-gradient(600px 300px at 85% 0,#14532d88,transparent),radial-gradient(600px 300px at 5% 0,#7f1d1d66,transparent),#05070d;min-height:100vh}
 header{position:sticky;top:0;z-index:9;background:#05070dcc;backdrop-filter:blur(15px);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18}
 .brand{display:flex;gap:10px;align-items:center}
-.flag{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#c1272d,#8f1d22);display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #c1272d55}
+.flag{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#c1272d,#8f1d22);display:grid;place-items:center;font-size:24px;box-shadow:0 8px 24px #c1272d55;overflow:hidden}
 .brand b{font-size:21px}.brand small{display:block;color:#94a3b8;font-size:10px;margin-top:2px}
 .live{color:#6ee7b7;border:1px solid #34d39955;background:#34d39914;padding:8px 12px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap}
 main{max-width:1100px;margin:auto;padding:14px 12px 20px}
@@ -37,13 +40,14 @@ h2{margin:2px 2px 11px;font-size:17px}
 .ads{margin-top:16px;min-height:110px;border:2px dashed #ffffff2a;border-radius:20px;background:#ffffff06;display:grid;place-items:center;text-align:center;color:#64748b;padding:18px}
 .ads b{font-size:15px;color:#94a3b8;letter-spacing:2px}
 .ads small{display:block;margin-top:5px;font-size:11px}
-.player.full{position:fixed;inset:0;z-index:99;border-radius:0;display:flex;flex-direction:column}
+.player.full{position:fixed;inset:0;z-index:99;border-radius:0;display:flex;flex-direction:column;background:#000}
 .player.full .screen{flex:1;aspect-ratio:auto}
+.player.full .head,.player.full .foot{display:none}
 @media(max-width:600px){.screen{aspect-ratio:16/10}.brand b{font-size:19px}}
 </style></head><body>
 <header>
 <div class="brand"><div class="flag"><img src="icon.png" style="width:100%;height:100%;object-fit:cover;border-radius:14px"></div>
-<div><b>القنوات المغربية</b><small>Moro TV • بث مباشر</small></div></>
+<div><b>القنوات المغربية</b><small>Moro TV • بث مباشر</small></div></div>
 <div class="live">● مباشر</div></header>
 <main>
 <h2>📺 اختر قناة</h2>
